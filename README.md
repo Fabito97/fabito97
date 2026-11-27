@@ -14,9 +14,13 @@ My primary experience is with **C#/.NET, Python, and TypeScript**, with experien
 
 My focus is building practical software, learning new technologies, and working on systems that solve real problems.
 
+---
+
 ### Certifications & Badges
 
 <div><a href="https://cloud.layer5.io/user/d8f9481b-1d97-4a03-8b3d-4aa73eaf07b8?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
+
+---
 
 ### Let's Connect
 
